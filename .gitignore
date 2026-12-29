@@ -13,3 +13,17 @@
 !flynn_ui.py
 !test_variations.py
 !test_scale.py
+
+# Android source and verified release artifact
+!android/
+!android/README.md
+!android/AndroidManifest.xml
+!android/EngineSmokeTest.java
+!android/src/
+!android/src/**
+!android/downloads/
+!android/downloads/*.apk
+android/build/
+android/dist/
+*.keystore
+*.jks

@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.inlikeflynn.studioai" android:versionCode="11" android:versionName="1.1-alpha">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <application android:label="Flynn Studio AI" android:theme="@android:style/Theme.Material.NoActionBar" android:allowBackup="false" android:supportsRtl="true">
+    <activity android:name=".MainActivity" android:exported="true">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+    <provider android:name=".ShareProvider" android:authorities="com.inlikeflynn.studioai.handoff" android:exported="false" android:grantUriPermissions="true"/>
+  </application>
+</manifest>
