@@ -1,0 +1,15 @@
+# Only source, documentation and tests are tracked.
+*
+!.gitignore
+!README.md
+!RESEARCH.md
+!FlynnStudioAI_v11.py
+!flynn_core.py
+!flynn_browser.py
+!flynn_variations.py
+!flynn_samples.py
+!flynn_reference.py
+!flynn_ref_ui.py
+!flynn_ui.py
+!test_variations.py
+!test_scale.py
