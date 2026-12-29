@@ -1,6 +1,6 @@
-# In Like Flynn DAO Developers
+# Flynn Studio AI v1.1
 
-Flynn Studio AI v1.1 desktop source; Android port planned.
+**Developed by In Like Flynn.** Flynn Studio AI is a digital audio workstation (DAW) assistant. This repository contains the Windows desktop source; an Android port is planned.
 
 A four-part Windows arranger for making original MIDI ideas and trying them with local WAV sounds. This build uses Python's standard library, Tk, and Windows audio. It runs locally without an API key. The composition engine uses music theory and seeded variation.
 
